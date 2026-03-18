@@ -1,0 +1,80 @@
+"$schema" = 'https://starship.rs/config-schema.json'
+
+add_newline = true
+command_timeout = 1000
+
+[battery]
+full_symbol = '🔋 '
+charging_symbol = '⚡️ '
+
+[[battery.display]]
+threshold = 100
+style = "bold green"
+
+[[battery.display]]
+threshold = 30
+style = "bold yellow"
+
+[[battery.display]]
+threshold = 10
+style = "bold red"
+
+[c]
+symbol = " "
+
+#[cpp]
+#symbol = " "
+#disabled = false
+
+[cmake]
+symbol = " "
+detect_files = ['CMakeLists.txt', 'CMakeCache.txt', 'CMakePresets.txt']
+
+[directory]
+read_only = " 󰌾"
+truncation_symbol = ".../"
+
+[docker_context]
+symbol = " "
+detect_files = ['compose.yml', 'compose.yaml', 'docker-compose.yml', 'docker-compose.yaml', 'Dockerfile', 'Containerfile']
+
+[git_branch]
+symbol = " "
+
+[git_commit]
+tag_symbol = '  '
+
+[golang]
+symbol = " "
+
+[hg_branch]
+symbol = " "
+
+[hostname]
+ssh_symbol = " "
+
+[java]
+symbol = " "
+
+[memory_usage]
+symbol = "󰍛 "
+disabled = false
+
+[os]
+disabled = false
+
+[os.symbols]
+Arch = " "
+Fedora = " "
+Linux = " "
+Macos = " "
+Manjaro = " "
+Raspbian = " "
+Redhat = " "
+RedHatEnterprise = " "
+RockyLinux = " "
+Redox = "󰀘 "
+
+[sudo]
+disabled = false
+
